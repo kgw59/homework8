@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kelvin Winney | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Kelvin Winney</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#summary">Summary</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="text-center text-white py-5 header-gradient">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Personal Portfolio</h1>
+            <p class="lead">Cybersecurity Student | Community Digital Advocate</p>
+            <a href="resume.pdf" id="downloadResume" class="btn btn-primary btn-lg mt-3">Download Resume</a>
+
+            <!-- Download Counter -->
+            <p class="mt-2">Downloads: <span id="downloadCount">0</span></p>
+        </div>
+    </header>
+
+    <div class="container text-center mt-4">
+        <h3 id="greeting"></h3>
+    </div>
+
+    <div class="container my-5">
+
+        <section id="summary" class="mb-5">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center">
+                    <img src="Kelvin.JPEG" class="img-fluid rounded shadow" alt="Kelvin Winney">
+                </div>
+                <div class="col-md-8">
+                    <h2 class="h2">Summary</h2>
+                    <p>
+                        Hello and welcome to my page. I am Navajo and native to the four corners area in northeast
+                        Arizona.
+                        I am a Junior studying cybersecurity and I plan to help develop my community’s digital literacy.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="mb-5">
+            <h2 class="h2 mb-3">Education</h2>
+
+            <!-- Dynamic Education Table -->
+            <div id="educationDynamic"></div>
+        </section>
+
+        <section id="experience" class="mb-5">
+            <h2 class="h2 mb-3">Experience</h2>
+
+            <!-- Dynamic Experience Table -->
+            <div id="experienceDynamic"></div>
+        </section>
+
+        <section id="skills" class="mb-5">
+            <h2 class="h2 mb-4 text-center">Skills</h2>
+            <div class="text-center mb-3">
+                <input type="text" id="skillInput" placeholder="Enter a skill" class="form-control w-50 d-inline">
+                <button id="addSkillBtn" class="btn btn-primary mt-2">Add Skill</button>
+            </div>
+
+            <div id="dynamicSkills" class="row g-4"></div>
+
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="card text-center shadow">
+                        <div class="card-body">
+                            <h5 class="card-title">HTML</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card text-center shadow">
+                        <div class="card-body">
+                            <h5 class="card-title">CSS</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card text-center shadow">
+                        <div class="card-body">
+                            <h5 class="card-title">Python</h5>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-sm-6">
+                    <div class="card text-center shadow">
+                        <div class="card-body">
+                            <h5 class="card-title">C++</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="mb-5">
+            <h2 class="h2 mb-4 text-center">Projects</h2>
+
+            <div class="row g-4"></div>
+
+            <!-- Dynamic Projects -->
+            <div id="dynamicProjects" class="row g-4 mt-3"></div>
+        </section>
+
+    </div>
+
+    <footer id="contact" class="text-white text-center py-4 footer-gradient">
+        <div class="container">
+            <p>Email: <a href="mailto:kgw59@nau.edu" class="text-white fw-bold">kgw59@nau.edu</a></p>
+            <p>Phone: <a href="tel:14809252100" class="text-white fw-bold">(480) 925-2100</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
